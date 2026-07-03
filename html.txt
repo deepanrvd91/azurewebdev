@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Website</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#222;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:#ffc107;
+}
+
+.hero{
+    padding:80px 20px;
+    text-align:center;
+    background:#e9ecef;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:20px;
+}
+
+button{
+    padding:12px 25px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#084298;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:40px 0;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    flex:1;
+    min-width:250px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+@media(max-width:768px){
+    .cards{
+        flex-direction:column;
+    }
+
+    .hero h1{
+        font-size:35px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>My Website</h1>
+<p>Welcome to My Website</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Gallery</a>
+<a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+<h1>Create Amazing Websites</h1>
+<p>Build responsive websites using HTML, CSS, and JavaScript.</p>
+
+<button onclick="showMessage()">Learn More</button>
+</section>
+
+<div class="container">
+
+<h2 style="text-align:center; margin-bottom:30px;">Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Web Design</h3>
+<p>Modern and attractive website designs.</p>
+</div>
+
+<div class="card">
+<h3>Development</h3>
+<p>Fast and responsive websites for all devices.</p>
+</div>
+
+<div class="card">
+<h3>Support</h3>
+<p>24/7 support for your website and business.</p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+<p>&copy; 2026 My Website | All Rights Reserved</p>
+</footer>
+
+<script>
+function showMessage() {
+    alert("Thanks for visiting our website!");
+}
+</script>
+
+</body>
+</html>
